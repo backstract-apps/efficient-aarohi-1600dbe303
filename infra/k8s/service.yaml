@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: efficient-aarohi-1600dbe303-srv
+spec:
+  selector:
+    app: efficient-aarohi-1600dbe303
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
